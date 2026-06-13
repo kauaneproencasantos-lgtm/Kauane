@@ -1,0 +1,225 @@
+Unindo o código estruturado que criamos anteriormente com o seu texto reflexivo sobre **"O Valor do Conhecimento"**, transformei o projeto em uma **Landing Page Educacional / Blog Conceitual**.
+
+O design foi adaptado para uma estética moderna e limpa, utilizando tons de azul escuro, azul marinho e branco, garantindo que o seu texto seja o grande protagonista da página. O layout continua 100% responsivo para celulares, tablets e computadores.
+
+Basta copiar o código abaixo e salvar como um arquivo `.html` (ex: `conhecimento.html`):
+
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O Valor do Conhecimento</title>
+    <style>
+        /* --- PALETA DE CORES E CONFIGURAÇÕES --- */
+        :root {
+            --azul-escuro-profundo: #0B132B;
+            --azul-marinho: #1C2541;
+            --azul-aceso: #48CAE4;
+            --branco: #FFFFFF;
+            --cinza-fundo: #F8F9FA;
+            --texto-corpo: #333333;
+            --texto-mutado: #6C757D;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--cinza-fundo);
+            color: var(--texto-corpo);
+            line-height: 1.8;
+        }
+
+        /* --- CABEÇALHO --- */
+        header {
+            background-color: var(--azul-escuro-profundo);
+            padding: 20px 5%;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        .logo {
+            color: var(--branco);
+            font-size: 1.3rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .logo span {
+            color: var(--azul-aceso);
+        }
+
+        /* --- SEÇÃO PRINCIPAL (HERO) --- */
+        .hero {
+            background: linear-gradient(135deg, var(--azul-escuro-profundo) 0%, var(--azul-marinho) 100%);
+            color: var(--branco);
+            min-height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 140px 5% 60px 5%;
+        }
+
+        .hero-content {
+            max-width: 800px;
+        }
+
+        .hero-content h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .hero-content h1 span {
+            color: var(--azul-aceso);
+            display: block;
+            font-size: 1.5rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        /* --- SEÇÃO DO TEXTO --- */
+        .conteudo {
+            max-width: 740px;
+            margin: -60px auto 80px auto;
+            background: var(--branco);
+            padding: 50px 60px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            position: relative;
+            z-index: 10;
+        }
+
+        .conteudo p {
+            font-size: 1.2rem;
+            margin-bottom: 25px;
+            color: var(--texto-corpo);
+            text-align: justify;
+        }
+
+        .conteudo p::first-letter {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: var(--azul-marinho);
+            float: left;
+            margin-right: 8px;
+            line-height: 1;
+        }
+
+        /* Remove o efeito da primeira letra nos parágrafos seguintes */
+        .conteudo p + p::first-letter {
+            font-size: 1.2rem;
+            font-weight: normal;
+            color: var(--texto-corpo);
+            float: none;
+            margin-right: 0;
+            line-height: inherit;
+        }
+
+        /* --- BOTÃO DE AÇÃO --- */
+        .cta-container {
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .btn-conhecimento {
+            background-color: var(--azul-marinho);
+            color: var(--branco);
+            padding: 15px 40px;
+            border: 2px solid var(--azul-marinho);
+            border-radius: 30px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(28, 37, 65, 0.2);
+        }
+
+        .btn-conhecimento:hover {
+            background-color: transparent;
+            color: var(--azul-marinho);
+            transform: translateY(-2px);
+        }
+
+        /* --- RODAPÉ --- */
+        footer {
+            background-color: var(--azul-escuro-profundo);
+            color: var(--texto-mutado);
+            text-align: center;
+            padding: 40px 20px;
+            font-size: 0.9rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        /* --- RESPONSIVIDADE --- */
+        @media (max-width: 768px) {
+            .hero-content h1 {
+                font-size: 2.5rem;
+            }
+
+            .conteudo {
+                margin: -30px 20px 40px 20px;
+                padding: 30px 25px;
+            }
+
+            .conteudo p {
+                font-size: 1.1rem;
+                text-align: left;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">INSIGHT<span>.</span></div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1><span>Reflexão</span>O Valor do Conhecimento</h1>
+        </div>
+    </section>
+
+    <main class="conteudo">
+        <p>O conhecimento é a ferramenta mais poderosa que um ser humano pode adquirir. Diferente de bens materiais, que podem ser perdidos ou desgastados com o tempo, aquilo que aprendemos se torna parte de quem somos e nos acompanha por toda a vida. Ele expande nossa visão de mundo, permitindo-nos enxergar além do óbvio e questionar a realidade ao nosso redor.</p>
+        
+        <p>Mais do que acumular dados ou decorar fórmulas, buscar o saber significa desenvolver a capacidade de pensar por si mesmo. É o conhecimento que nos dá autonomia para tomar decisões conscientes, resolver problemas complexos e criar soluções inovadoras para a sociedade.</p>
+        
+        <p>Quem investe no próprio aprendizado reconstrói sua história diariamente. Em um mundo em constante transformação, a curiosidade e a vontade de aprender são as chaves que abrem portas para o futuro, transformando desafios em grandes oportunidades de crescimento pessoal e coletivo.</p>
+
+        <div class="cta-container">
+            <button class="btn-conhecimento" id="btnDescobrir">Expandir Meus Horizontes</button>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Conhecimento & Evolução. Desenvolvido de forma limpa e responsiva.</p>
+    </footer>
+
+    <script>
+        // Adiciona uma mensagem inspiradora interativa ao clicar no botão
+        document.getElementById('btnDescobrir').addEventListener('click', function() {
+            alert('A jornada do aprendizado nunca termina. Continue curioso e explorando o mundo!');
+        });
+    </script>
+</body>
+</html>
+
+```
